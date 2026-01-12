@@ -3,94 +3,123 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Your Name | Portfolio</title>
+    <title>Arbab Hassan | Portfolio</title>
     <link rel="stylesheet" href="css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
   </head>
   <body>
+    <nav class="navbar">
+      <div class="logo">Arbab Hassan</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="menu-icon">
+        <i class="fas fa-bars"></i>
+      </div>
+    </nav>
+
     <header class="hero">
       <div class="hero-content">
-        <h1>Your Name</h1>
-        <h2>MERN Stack Developer</h2>
-        <p>
-          I am a passionate BSIT graduate learning full-stack web development
-          with a focus on building clean, scalable, and user-friendly
-          applications.
+        <span class="badge">BSIT Graduate · MERN Stack Developer</span>
+        <h1>Hi, I’m Arbab Hassan</h1>
+        <p style="text-align: justify">
+          A passionate software developer with a strong interest in building
+          modern, responsive, and scalable web applications. I focus on writing
+          clean code and delivering user-friendly digital experiences.
         </p>
       </div>
     </header>
 
-    <section class="about">
+    <section id="about" class="section">
       <h3>About Me</h3>
-      <p>
-        I am a BSIT graduate currently focused on mastering the MERN stack. I
-        enjoy solving problems through code and continuously improving my
-        development skills. My career goal is to work as a professional software
-        engineer and contribute to meaningful projects.
+      <p style="text-align: justify">
+        I hold a Bachelor of Science in Information Technology (BSIT) degree
+        from the University of Gujrat (UOG). I am currently focused on MERN
+        stack development and enjoy building full-stack applications that solve
+        real-world problems. My goal is to grow as a professional software
+        engineer and contribute to impactful and meaningful products.
       </p>
     </section>
 
-    <section class="skills">
+    <section id="skills" class="section">
       <h3>Skills</h3>
       <div class="skills-grid">
-        <div>HTML</div>
-        <div>CSS</div>
-        <div>JavaScript</div>
-        <div>React</div>
-        <div>Node.js</div>
-        <div>MongoDB</div>
-        <div>Git & GitHub</div>
-        <div>Problem Solving</div>
-        <div>Communication</div>
+        <div><i class="fab fa-html5"></i><span>HTML</span></div>
+        <div><i class="fab fa-css3-alt"></i><span>CSS</span></div>
+        <div><i class="fab fa-js"></i><span>JavaScript</span></div>
+        <div><i class="fab fa-react"></i><span>React</span></div>
+        <div><i class="fab fa-node-js"></i><span>Node.js</span></div>
+        <div><i class="fas fa-database"></i><span>MongoDB</span></div>
+        <div><i class="fab fa-github"></i><span>Git & GitHub</span></div>
+        <div><i class="fas fa-users"></i><span>Team Collaboration</span></div>
       </div>
     </section>
 
-    <section class="projects">
+    <section id="projects" class="section">
       <h3>Projects</h3>
 
-      <div class="project-card">
-        <h4>Portfolio Website</h4>
-        <p>
-          A responsive personal portfolio website built using HTML, CSS, and
-          JavaScript to showcase my skills and projects.
-        </p>
-        <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
-        <a href="https://github.com/yourusername/portfolio" target="_blank"
-          >GitHub Repository</a
-        >
-      </div>
+      <div class="projects-grid">
+        <div class="project-card featured">
+          <i class="fas fa-heartbeat"></i>
+          <h4>HealthConnect</h4>
+          <p style="text-align: justify">
+            HealthConnect is my Final Year Project (FYP), a smart healthcare
+            management system designed to streamline patient records,
+            appointments, and healthcare workflows through a modern web
+            interface.
+          </p>
+          <span>MERN Stack · Healthcare System</span>
+          <a href="https://healthconnect-arbab-git.vercel.app/" target="_blank"
+            >Live Demo</a
+          >
+        </div>
 
-      <div class="project-card">
-        <h4>Task Manager App</h4>
-        <p>
-          A simple task management web application that allows users to add,
-          delete, and manage daily tasks.
-        </p>
-        <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
-        <a href="https://github.com/yourusername/task-manager" target="_blank"
-          >GitHub Repository</a
-        >
+        <div class="project-card">
+          <i class="fas fa-plane-departure"></i>
+          <h4>TravelNest App</h4>
+          <p style="text-align: justify">
+            TravelNest is a simple Airbnb-style web application that allows
+            users to explore and list travel stays, focusing on clean UI,
+            responsiveness, and smooth user experience.
+          </p>
+          <span>React · Modern UI</span>
+          <a
+            href="https://github.com/arbabhassan1/TravelNest-App"
+            target="_blank"
+            >View Code</a
+          >
+        </div>
       </div>
     </section>
 
-    <section class="contact">
+    <section id="contact" class="section contact">
       <h3>Contact</h3>
-      <p>Email: yourname@email.com</p>
       <p>
-        GitHub:
-        <a href="https://github.com/yourusername" target="_blank"
-          >github.com/yourusername</a
+        <i class="fas fa-envelope"></i>
+        <a href="mailto:work.arbabhassan@gmail.com"
+          >work.arbabhassan@gmail.com</a
         >
       </p>
       <p>
-        LinkedIn:
-        <a href="https://linkedin.com/in/yourprofile" target="_blank"
-          >linkedin.com/in/yourprofile</a
+        <i class="fab fa-github"></i>
+        <a href="https://github.com/arbabhassan1" target="_blank"
+          >github.com/arbabhassan1</a
         >
       </p>
     </section>
 
     <footer>
-      <p>© 2026 Your Name</p>
+      <p>© Arbab Hassan</p>
     </footer>
 
     <script src="js/script.js"></script>
